@@ -1,0 +1,19 @@
+# Núcleo 
+ultralytics==8.3.3 
+torch>=2.2.0 
+torchvision>=0.17.0 
+numpy>=1.24.0 
+opencv-python>=4.8.0.76 
+PyYAML>=6.0.1 
+tqdm>=4.66.0 
+
+# Utilidades 
+matplotlib>=3.7.0 
+scikit-learn>=1.3.0 
+pandas>=2.1.0 
+
+# Anotação (opcional - se for usar label studio/roboflow export, não é obrigatório) 
+# label-studio>=1.11.0 
+
+# Para GPU com CUDA: instale a roda correta do PyTorch conforme sua versão CUDA 
+# https://pytorch.org/get-started/locally/

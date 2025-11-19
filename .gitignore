@@ -1,0 +1,14 @@
+# Entornos Virtuais
+__pycache__/
+venv/
+.venv/
+
+# Datasets e Dados Locais
+dataset_yolo/
+runs/
+scripts/__pycache__/
+src/postprocess/__pycache__/
+src/utils/__pycache__/
+teste/
+data.yaml
+yolov8n.pt

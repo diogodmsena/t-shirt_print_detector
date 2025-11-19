@@ -1,0 +1,14 @@
+# Modelo base e parâmetros de treino (Ultralytics)
+model: yolov8n.pt
+imgsz: 640
+epochs: 150
+batch: 16
+lr0: 0.005
+lrf: 0.1
+optimizer: SGD
+cos_lr: true
+patience: 30
+device: cpu # Use 'cpu' ou número da GPU
+pretrained: true
+amp: true
+close_mosaic: 10
